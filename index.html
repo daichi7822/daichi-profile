@@ -7,26 +7,31 @@
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
   body { font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; color:#2b2b2b; background:#fdfaf6; line-height:1.8; }
-  .wrap { max-width:640px; margin:0 auto; padding:48px 24px 64px; }
-  .hero { text-align:center; margin-bottom:48px; }
-  .hero img { width:160px; height:160px; object-fit:cover; border-radius:50%; border:3px solid #f08300; }
-  .hero .label { color:#f08300; font-weight:bold; letter-spacing:.2em; font-size:14px; margin-top:16px; }
-  .hero h1 { font-size:32px; margin:4px 0; }
-  .hero .kana { color:#888; font-size:14px; }
-  .hero p.lead { margin-top:20px; text-align:left; }
-  section { margin-bottom:40px; }
-  h2 { font-size:20px; border-left:4px solid #f08300; padding-left:12px; margin-bottom:16px; }
+  .wrap { max-width:640px; margin:0 auto; padding:56px 24px 64px; }
+  .hero { text-align:center; margin-bottom:56px; }
+  .hero img { width:150px; height:150px; object-fit:cover; border-radius:50%; border:3px solid #f08300; }
+  .hero .label { color:#f08300; font-weight:bold; letter-spacing:.25em; font-size:13px; margin-top:18px; }
+  .hero h1 { font-size:34px; letter-spacing:.05em; margin:2px 0; }
+  .hero .kana { color:#999; font-size:13px; letter-spacing:.3em; }
+  .hero p.lead { margin:24px auto 0; max-width:480px; text-align:left; color:#444; }
+  section { margin-bottom:48px; }
+  h2 { font-size:15px; letter-spacing:.25em; color:#c96a00; margin-bottom:20px; display:flex; align-items:center; gap:12px; }
+  h2::after { content:""; flex:1; height:1px; background:#f0ddc4; }
   ul { list-style:none; }
-  ul li { padding:10px 0; border-bottom:1px solid #eee3d5; }
-  .career li { background:#fff; border:1px solid #f0e2cf; border-left:4px solid #f08300; border-radius:10px; padding:16px 18px; margin-bottom:12px; box-shadow:0 1px 4px rgba(180,120,40,.06); }
-  .career .when { display:inline-block; background:#fdf0dd; color:#c96a00; font-size:12px; font-weight:bold; border-radius:999px; padding:2px 10px; margin-bottom:6px; }
-  .career strong { font-size:17px; }
-  .career p { color:#555; font-size:15px; margin-top:4px; }
   .flow { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
-  .flow span.step { background:#fff; border:1px solid #f0d9bd; border-radius:999px; padding:6px 14px; font-size:14px; }
-  .flow span.arrow { color:#f08300; }
-  .contact a { color:#00a9ce; text-decoration:none; }
-  footer { text-align:center; color:#aaa; font-size:12px; margin-top:56px; }
+  .flow span.step { background:#fff; border:1px solid #f0d9bd; border-radius:999px; padding:7px 16px; font-size:14px; }
+  .flow span.arrow { color:#f08300; font-weight:bold; }
+  .contact li { padding:12px 4px; border-bottom:1px solid #f0e2cf; display:flex; gap:16px; }
+  .contact .k { color:#c96a00; font-weight:bold; font-size:13px; letter-spacing:.15em; width:64px; flex-shrink:0; padding-top:3px; }
+  .contact a { color:#2b2b2b; text-decoration:none; }
+  .career { position:relative; margin-left:72px; padding-left:26px; }
+  .career::before { content:""; position:absolute; left:0; top:14px; bottom:14px; width:2px; background:linear-gradient(#f08300,#f3d3ac); }
+  .career li { position:relative; margin-bottom:28px; }
+  .career li:last-child { margin-bottom:0; }
+  .career .when { position:absolute; left:-98px; top:1px; width:84px; text-align:center; background:#f08300; color:#fff; font-size:11px; font-weight:bold; letter-spacing:.05em; border-radius:999px; padding:4px 0; box-shadow:0 2px 6px rgba(240,131,0,.3); }
+  .career strong { font-size:17px; }
+  .career p { color:#666; font-size:14.5px; margin-top:2px; }
+  footer { text-align:center; color:#bbb; font-size:12px; margin-top:64px; letter-spacing:.1em; }
 </style>
 </head>
 <body>
@@ -49,26 +54,24 @@
     </div>
   </section>
 
-  <section class="contact">
+  <section>
     <h2>連絡先</h2>
-    <ul>
-      <li>メール：<a href="mailto:daichi7822daichi@gmail.com">daichi7822daichi@gmail.com</a></li>
-      <li>電話：<a href="tel:07074311180">070-7431-1180</a></li>
-      <li>LINE：名刺のQRコードから追加してください</li>
+    <ul class="contact">
+      <li><span class="k">メール</span><a href="mailto:daichi7822daichi@gmail.com">daichi7822daichi@gmail.com</a></li>
+      <li><span class="k">電話</span><a href="tel:07074311180">070-7431-1180</a></li>
+      <li><span class="k">LINE</span><span>名刺のQRコードから追加してください</span></li>
     </ul>
   </section>
 
   <section>
     <h2>経歴</h2>
     <ul class="career">
-      <li><span class="when">2023年〜</span><br><strong>IT会社を共同創業</strong>
-        <p>学生時代に友人と立ち上げ、Webサイト・システム開発・EC支援を展開。顧客60社以上と取引し、売上は1年目約1,200万円、2年目約1,500万円。開発だけでなく経理・経営管理も担い、日商簿記2級を取得。</p></li>
-      <li><span class="when">2023〜2024年</span><br><strong>エンジニアスクール講師</strong>
-        <p>約45名の受講生に、HTML/CSS・JavaScript・PHP・データベース・Gitを約100回講義。「分からない人の目線で説明する」ことが強み。</p></li>
-      <li><span class="when">2025年〜現職</span><br><strong>ITコンサルタント</strong>
-        <p>地方銀行向けAI営業支援システムのプロジェクトで、業務整理からAI活用の構想・提案、画面モックの具体化、設計・検証までを担当。複数の地方銀行へのAI活用説明・デモも実施。</p></li>
-      <li><span class="when">その他</span><br><strong>実績</strong>
-        <p>出勤・交通費管理システムを税理士事務所に提供し実際に運用中。ブロックチェーンを活用したレビューシステムの研究で国際学会論文を発表。</p></li>
+      <li><span class="when">2023年〜</span><strong>IT会社を共同創業</strong>
+        <p>顧客60社以上、売上は2年目約1,500万円。</p></li>
+      <li><span class="when">2023〜2024年</span><strong>エンジニアスクール講師</strong>
+        <p>約45名に約100回の講義を担当。</p></li>
+      <li><span class="when">2025年〜現職</span><strong>フューチャー株式会社 ITコンサルタント</strong>
+        <p>地方銀行向けAI営業支援プロジェクトを担当。複数行へのAI説明・デモも実施。</p></li>
     </ul>
   </section>
 

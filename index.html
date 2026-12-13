@@ -18,6 +18,10 @@
   h2 { font-size:20px; border-left:4px solid #f08300; padding-left:12px; margin-bottom:16px; }
   ul { list-style:none; }
   ul li { padding:10px 0; border-bottom:1px solid #eee3d5; }
+  .career li { background:#fff; border:1px solid #f0e2cf; border-left:4px solid #f08300; border-radius:10px; padding:16px 18px; margin-bottom:12px; box-shadow:0 1px 4px rgba(180,120,40,.06); }
+  .career .when { display:inline-block; background:#fdf0dd; color:#c96a00; font-size:12px; font-weight:bold; border-radius:999px; padding:2px 10px; margin-bottom:6px; }
+  .career strong { font-size:17px; }
+  .career p { color:#555; font-size:15px; margin-top:4px; }
   .flow { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
   .flow span.step { background:#fff; border:1px solid #f0d9bd; border-radius:999px; padding:6px 14px; font-size:14px; }
   .flow span.arrow { color:#f08300; }
@@ -37,11 +41,15 @@
 
   <section>
     <h2>経歴</h2>
-    <ul>
-      <li><strong>IT会社を共同創業</strong>（2023年設立）<br>学生時代に友人と立ち上げ、Webサイト・システム開発・EC支援を展開。顧客60社以上と取引し、売上は1年目約1,200万円、2年目約1,500万円。開発だけでなく経理・経営管理も担い、日商簿記2級を取得。</li>
-      <li><strong>エンジニアスクール講師</strong><br>約45名の受講生に、HTML/CSS・JavaScript・PHP・データベース・Gitを約100回講義。「分からない人の目線で説明する」ことが強み。</li>
-      <li><strong>ITコンサルタント</strong>（現職）<br>地方銀行向けAI営業支援システムのプロジェクトで、業務整理からAI活用の構想・提案、画面モックの具体化、設計・検証までを担当。複数の地方銀行へのAI活用説明・デモも実施。</li>
-      <li><strong>その他</strong><br>出勤・交通費管理システムを税理士事務所に提供し実際に運用中。ブロックチェーンを活用したレビューシステムの研究で国際学会論文を発表。</li>
+    <ul class="career">
+      <li><span class="when">2023年〜</span><br><strong>IT会社を共同創業</strong>
+        <p>学生時代に友人と立ち上げ、Webサイト・システム開発・EC支援を展開。顧客60社以上と取引し、売上は1年目約1,200万円、2年目約1,500万円。開発だけでなく経理・経営管理も担い、日商簿記2級を取得。</p></li>
+      <li><span class="when">2023〜2024年</span><br><strong>エンジニアスクール講師</strong>
+        <p>約45名の受講生に、HTML/CSS・JavaScript・PHP・データベース・Gitを約100回講義。「分からない人の目線で説明する」ことが強み。</p></li>
+      <li><span class="when">2025年〜現職</span><br><strong>ITコンサルタント</strong>
+        <p>地方銀行向けAI営業支援システムのプロジェクトで、業務整理からAI活用の構想・提案、画面モックの具体化、設計・検証までを担当。複数の地方銀行へのAI活用説明・デモも実施。</p></li>
+      <li><span class="when">その他</span><br><strong>実績</strong>
+        <p>出勤・交通費管理システムを税理士事務所に提供し実際に運用中。ブロックチェーンを活用したレビューシステムの研究で国際学会論文を発表。</p></li>
     </ul>
   </section>
 

@@ -23,6 +23,14 @@
   .flow span.arrow { color:#f08300; }
   .contact a { color:#00a9ce; text-decoration:none; }
   footer { text-align:center; color:#aaa; font-size:12px; margin-top:56px; }
+
+  .career { position:relative; }
+  .career::before { content:""; position:absolute; left:43px; top:14px; bottom:14px; width:2px; background:linear-gradient(#f08300,#f3d3ac); }
+  .career li { position:relative; display:flex; gap:18px; margin-bottom:26px; border-bottom:none; padding:0; }
+  .career li:last-child { margin-bottom:0; }
+  .career .when { flex:0 0 88px; height:fit-content; text-align:center; background:#f08300; color:#fff; font-size:11px; font-weight:bold; border-radius:999px; padding:4px 0; position:relative; z-index:1; margin-top:2px; }
+  .career .body { flex:1; }
+  .career p { color:#555; font-size:15px; margin-top:2px; }
 </style>
 </head>
 <body>
@@ -41,11 +49,15 @@
   </section>
   <section>
     <h2>経歴</h2>
-    <ul>
-      <li><strong>IT会社を共同創業</strong>（2023年設立）<br>学生時代に友人と立ち上げ、Webサイト・システム開発・EC支援を展開。顧客60社以上と取引し、売上は1年目約1,200万円、2年目約1,500万円。開発だけでなく経理・経営管理も担い、日商簿記2級を取得。</li>
-      <li><strong>エンジニアスクール講師</strong><br>約45名の受講生に、HTML/CSS・JavaScript・PHP・データベース・Gitを約100回講義。「分からない人の目線で説明する」ことが強み。</li>
-      <li><strong>フューチャー株式会社 ITコンサルタント</strong>（現職）<br>地方銀行向けAI営業支援システムのプロジェクトで、業務整理からAI活用の構想・提案、画面モックの具体化、設計・検証までを担当。複数の地方銀行へのAI活用説明・デモも実施。</li>
-      <li><strong>その他</strong><br>出勤・交通費管理システムを税理士事務所に提供し実際に運用中。ブロックチェーンを活用したレビューシステムの研究で国際学会論文を発表。</li>
+    <ul class="career">
+      <li><span class="when">2023年〜</span><div class="body"><strong>IT会社を共同創業</strong>
+        <p>学生時代に友人と立ち上げ、Webサイト・システム開発・EC支援を展開。顧客60社以上と取引し、売上は1年目約1,200万円、2年目約1,500万円。開発だけでなく経理・経営管理も担い、日商簿記2級を取得。</p></div></li>
+      <li><span class="when">2023〜2024年</span><div class="body"><strong>エンジニアスクール講師</strong>
+        <p>約45名の受講生に、HTML/CSS・JavaScript・PHP・データベース・Gitを約100回講義。「分からない人の目線で説明する」ことが強み。</p></div></li>
+      <li><span class="when">2025年〜現職</span><div class="body"><strong>フューチャー株式会社 ITコンサルタント</strong>
+        <p>地方銀行向けAI営業支援システムのプロジェクトで、業務整理からAI活用の構想・提案、画面モックの具体化、設計・検証までを担当。複数の地方銀行へのAI活用説明・デモも実施。</p></div></li>
+      <li><span class="when">その他</span><div class="body"><strong>実績</strong>
+        <p>出勤・交通費管理システムを税理士事務所に提供し実際に運用中。ブロックチェーンを活用したレビューシステムの研究で国際学会論文を発表。</p></div></li>
     </ul>
   </section>
 
